@@ -57,13 +57,13 @@ $('rm').innerHTML=[
 const qs=[
  ['What is the difference between the two apps?','Frame Editor cuts your recordings: it removes silences and filler words and sends the edit to Premiere Pro. FrameFlow converts files from one format to another. Many people will use FrameFlow first, then edit in Frame Editor.'],
  ['Do I need Premiere Pro?','Frame Editor is built to hand its cut to Premiere Pro, so you\'ll want it for the finishing work. FrameFlow doesn\'t need any other app.'],
- ['Which computers do they run on?','Frame Editor runs on a recent Mac, and Apple silicon works best because transcription runs on your own computer. FrameFlow and Frame Editor Lab, the early test version, run on Macs with an Apple chip (M1 or newer) and on Windows PCs.'],
+ ['Which computers do they run on?','Frame Editor runs on a recent Mac, and Apple silicon works best because transcription runs on your own computer. FrameFlow runs on Macs with an Apple chip (M1 or newer) and on Windows PCs, and Frame Editor Lab, the early test version coming soon, will too.'],
  ['Do I need an account for FrameFlow?','Yes. It is free. You sign in with your email, and you can reset your password or delete your account from inside the app.'],
  ['Are my files uploaded anywhere?','No. Transcription, cutting and conversion all happen on your own computer.'],
  ['Does Frame Editor work with Telugu?','Yes. It transcribes Telugu, English, and the two mixed together.'],
  ['Which cameras does FrameFlow support?','It has presets for Sony, Canon, Panasonic, Fujifilm, GoPro, DJI and iPhone, and it can convert files from other cameras too.'],
  ['How much will they cost?','Pricing for Frame Editor isn\'t set yet. We\'ll share it here before it\'s released.'],
- ['When can I try them?','FrameFlow is out now: download it from the FrameFlow section, for Mac or Windows. Frame Editor is still in testing, but you can try the early Lab version from the Frame Editor section, and the roadmap above shows where it is right now.']
+ ['When can I try them?','FrameFlow is out now: download it from the FrameFlow section, for Mac or Windows. Frame Editor and its early Lab version are still in testing. The Lab version is coming soon, and the roadmap above shows where each one is right now.']
 ];
 $('qs').innerHTML=qs.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
